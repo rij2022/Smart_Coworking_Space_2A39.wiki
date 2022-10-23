@@ -8,6 +8,9 @@ Welcome to the Smart_Coworking_Space_2A39 wiki!
 - [x] installation QT
 - [x] elaborations des interfaces
 - [x] finaliser le cahier des charges 
-- [ ] presentation projet
+- [x] presentation projet
+- [x] finaliser les 4Cruds
+- [x] implementer les metiers 
+- [x] mettre le travail ellabore sur github
 
 
