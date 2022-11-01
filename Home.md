@@ -9,8 +9,9 @@ Welcome to the Smart_Coworking_Space_2A39 wiki!
 - [x] elaborations des interfaces
 - [x] finaliser le cahier des charges 
 - [x] presentation projet
+- [x] modele relationnel /modele entite association
 - [x] finaliser les 4Cruds
-- [x] implementer les metiers 
+- [ ] implementer les metiers 
 - [x] mettre le travail ellabore sur github
 
 
